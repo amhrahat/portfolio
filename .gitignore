@@ -16,3 +16,7 @@ Thumbs.db
 *.synctex.gz
 *.fls
 *.fdb_latexmk
+
+# Local settings and secrets
+.claude/
+.env
