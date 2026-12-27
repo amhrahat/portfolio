@@ -16,6 +16,8 @@ Plain HTML, CSS and a little JavaScript. There is no build step: GitHub Pages se
 | `Abdullah_Rahat_Resume.pdf` | Resume linked from the site |
 | `Abdullah_Rahat_Rsume_SWE.pdf` | Same resume under its old name, so links already shared still open |
 
+After changing `style.css` or `script.js`, raise the number in their links in `index.html` (`style.css?v=2`). Browsers keep the old file for up to 10 minutes otherwise, and returning visitors see the new page with the old styling.
+
 ## Updating the resume
 
 1. Edit `cv.tex` and compile it with Overleaf, TeX Live or `tectonic cv.tex`.
