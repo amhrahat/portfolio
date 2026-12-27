@@ -8,10 +8,12 @@
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 
+\usepackage[dvipsnames]{xcolor} 
+
 \hypersetup{
     colorlinks=true,
     linkcolor=black,
-    urlcolor=black
+    urlcolor=blue 
 }
 
 \titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
@@ -34,16 +36,17 @@
 % SUMMARY
 % ---------------------------------------------------------------
 \section*{Summary}
-Software Engineer with experience building Agentic AI systems using FastAPI, LangChain, and LangGraph, including RAG pipelines, asynchronous workflows, and observability tooling. Background in backend development for ERP systems and cross-platform Flutter applications. Published researcher in deep learning model compression.
+Software Engineer with experience building Agentic AI systems in ERP using FastAPI and LangChain, including RAG pipelines. Background in backend development for ERP systems in SAP ABAP application development and SAP Cloud Integration Platform.
 
 % ---------------------------------------------------------------
 % SKILLS
 % ---------------------------------------------------------------
 \section*{Technical Skills}
-\textbf{Languages:} Python, SQL, Java, Dart \\
-\textbf{Frameworks:} FastAPI, Spring Boot, Flutter (Riverpod, GoRouter, Hive, Dio) \\
+\textbf{Languages:} Python, SQL, Java, ABAP \\
+\textbf{Frameworks:} FastAPI, LangChain, LangGraph \\
 \textbf{Databases:} PostgreSQL, Pgvector, Redis \\
-\textbf{AI/ML:} LangChain, LangGraph, RAG, Langfuse, OCR, XGBoost \\
+\textbf{AI Engineering:} Agentic AI, RAG, Tool Calling, LLM Integration \\
+\textbf{SAP:} ABAP, ALV Reports, Smart Forms, Module Pool, SAP BTP, OData, Cloud Integration, Joule Studio \\
 \textbf{Tools:} Docker, Git, Celery, Postman, Prometheus, Loki, Grafana, Linux
 
 % ---------------------------------------------------------------
@@ -51,88 +54,74 @@ Software Engineer with experience building Agentic AI systems using FastAPI, Lan
 % ---------------------------------------------------------------
 \section*{Experience}
 
-\textbf{Software Engineer I} \hfill Oct 2025 -- Present\\
-Wyze Tech Ltd \hfill Dhaka, Bangladesh
+\textbf{SAP Developer} \hfill Nov 2026 -- Present\\
+\href{https://www.eitekh.com/}{Eitekh} \hfill Dhaka, Bangladesh
 \begin{itemize}
-    \item Built a Flutter application consuming FastAPI backend services, following clean architecture and modular design with Riverpod, GoRouter, Hive, and Dio.
-    \item Developed Agentic AI systems using FastAPI, LangChain, and LangGraph with multi-step tool execution, integrating Langfuse for observability.
-    \item Implemented asynchronous workflows using Redis and Celery, and configured Prometheus, Loki, and Grafana for logging and tracing.
-    \item Implemented RAG pipelines using Pgvector and external knowledge sources to generate contextual responses.
+    \item Working on SAP development initiatives involving modern ABAP, SAP BTP, Cloud Integration (CPI), OData services, and enterprise system integrations.
+    \item Exploring AI agent integration with SAP systems, focusing on intelligent workflow automation and enterprise service integration.
+\end{itemize}
+
+\textbf{Software Engineer I} \hfill Oct 2025 -- Oct 2026\\
+\href{https://wyzetechltd.com/}{Wyze Tech Ltd} \hfill Dhaka, Bangladesh 
+\begin{itemize}
+    \item Developed the Flutter application for the company's core product using Riverpod, GoRouter, Hive, and Dio, collaborating with product and design teams on financial workflows, testing, and documentation.
+    \item Built Agentic AI workflows for ERPNext using LangChain and LangGraph, implementing tool calling, persistent memory, and observability with Langfuse.
+    \item Implemented asynchronous task processing using Redis and Celery and developed RAG pipelines with PostgreSQL and Pgvector for enterprise knowledge retrieval.
 \end{itemize}
 
 \vspace{4pt}
 \textbf{Software Engineer} \hfill Feb 2025 -- Sep 2025\\
-Giga Tech Ltd \hfill Dhaka, Bangladesh
+\href{https://gigatechltd.com/}{Giga Tech Ltd} \hfill Dhaka, Bangladesh
 \begin{itemize}
-    \item Developed and maintained backend services for ERP systems using FastAPI and PostgreSQL.
-    \item Designed REST APIs for inventory, order, and user workflows with optimized data handling.
-    \item Built and deployed a containerized OCR service for ERP document processing.
-    \item Implemented report enhancements, production bug fixes, and transaction code maintenance for an ERP system supporting one million users.
-    \item Supported functional consultants by analyzing business requirements and database tables to assist in issue investigation and validation.
+    \item Developed and maintained SAP ABAP applications for a food distribution system serving over one million users.
+    \item Designed custom SAP tables and Data Dictionary objects, developed Module Pool applications, and built ALV reports and Smart Forms.
+    \item Debugged production issues, performed root-cause analysis, and managed transport requests across development and production systems.
 \end{itemize}
-
 % ---------------------------------------------------------------
 % PROJECTS
 % ---------------------------------------------------------------
 \section*{Projects}
 
-\textbf{Blog Platform API} (Spring Boot) \hfill \href{https://github.com/amhrahat/springboot_blog_app}{GitHub}
-\begin{itemize}
-    \item Engineered a production-ready blog platform API with JWT authentication, role-based authorization, and OTP-based email verification.
-    \item Architected a scalable backend with dependency injection, validation, and service-layer separation using PostgreSQL and Hibernate.
-    \item Integrated Gemini API for AI-powered content generation and containerized services with Docker; documented via OpenAPI/Swagger.
-\end{itemize}
 
 \vspace{4pt}
-\textbf{Email Generation Assistant} (FastAPI, LangGraph) \hfill \href{https://github.com/amhrahat/evaluatio-ai-email-generation}{GitHub}
+\textbf{Email Generation Assistant}
+\hfill \href{https://github.com/amhrahat/evaluatio-ai-email-generation}{GitHub}
+
 \begin{itemize}
-    \item Built an email generation system using LangGraph and OpenRouter with dual LLM models for response comparison.
-    \item Implemented structured outputs with Pydantic, a modular service-layer architecture, and SQLAlchemy-based persistence.
-    \item Developed an evaluation pipeline measuring fact coverage, tone alignment, and structure quality, producing automated CSV/JSON reports.
+    \item Built an email generation system using LangChain and OpenRouter with dual LLM models for response comparison and evaluation.
+    \item Implemented structured outputs with Pydantic, SQLAlchemy-based persistence, and an automated evaluation pipeline measuring fact coverage, tone alignment, and response quality.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{MediAI} (FastAPI, LangGraph) \hfill \href{https://github.com/amhrahat/shukhee_demo}{GitHub}
+\vspace{3pt}
+
+\textbf{MediAI}
+\hfill \href{https://github.com/amhrahat/mediai}{GitHub}
+
 \begin{itemize}
     \item Built an AI-powered healthcare assistant integrating clinical risk prediction, patient triage, and structured medical note generation.
-    \item Developed an XGBoost-based risk stratification model and LLM-driven specialty routing with structured JSON outputs.
-    \item Designed a modular architecture with environment-based configuration and an interactive API documentation interface.
+    \item Developed an XGBoost-based risk stratification model and LLM-driven specialty routing with structured JSON outputs and a modular backend architecture.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{ERPNext Agentic AI System} \hfill \href{https://github.com/amhrahat/erp_agent}{GitHub}
+\vspace{3pt}
+
+\textbf{ERPNext Agentic AI System}
+\hfill \href{https://github.com/amhrahat/erp_agent}{GitHub}
+
 \begin{itemize}
-    \item Built an LLM-powered agent integrating ERPNext via Frappe APIs for natural language-driven operations.
-    \item Implemented tool-based execution with schema enforcement, failure handling, and persistent memory with summarization.
-    \item Supported hybrid LLMs (Ollama, Gemini) and integrated Langfuse for observability.
+    \item Built an LLM-powered agent integrating ERPNext through Frappe APIs, enabling natural language-driven enterprise operations.
+    \item Implemented schema-enforced tool execution, persistent memory with summarization, hybrid LLM support (Ollama and Gemini), and Langfuse observability.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{ReAct Graph AI Agent} \hfill \href{https://github.com/amhrahat/ReAct-Graph-AI-Agent}{GitHub}
+\vspace{3pt}
+
+\textbf{ReAct Graph AI Agent}
+\hfill \href{https://github.com/amhrahat/ReAct-Graph-AI-Agent}{GitHub}
+
 \begin{itemize}
-    \item Engineered a graph-based LLM agent using LangGraph with conditional routing and stateful execution.
-    \item Implemented ReAct reasoning with dynamic tool invocation across search, ArXiv, and Wikipedia sources.
-    \item Integrated multi-model backends (Gemini, Ollama) with a FastAPI layer for scalable, asynchronous interaction.
+    \item Engineered a graph-based LLM agent using LangGraph with conditional routing, stateful execution, and ReAct reasoning.
+    \item Implemented dynamic tool invocation across search, ArXiv, and Wikipedia sources, with Gemini and Ollama model support through FastAPI.
 \end{itemize}
 
-\vspace{4pt}
-\textbf{Emergency Connect} (Flutter) \hfill \href{https://github.com/amhrahat/emergency-connect}{GitHub}
-\begin{itemize}
-    \item Developed a cross-platform emergency assistance application with local JSON-based data management.
-    \item Implemented platform-specific support for Android, iOS, Linux, macOS, and Windows using reusable widgets.
-\end{itemize}
-
-\vspace{4pt}
-\textbf{To-Do API} (Spring Boot) \hfill \href{https://github.com/amhrahat/SpringBoot-To-Do-App}{GitHub}
-\begin{itemize}
-    \item Developed a task management REST API with layered architecture, DTO mapping, and Docker-based deployment.
-\end{itemize}
-
-\vspace{4pt}
-\textbf{Task Manager CLI} (Java) \hfill \href{https://github.com/amhrahat/Task-Manager}{GitHub}
-\begin{itemize}
-    \item Developed a CLI-based task manager applying OOP principles and clean modular design for task operations.
-\end{itemize}
 
 % ---------------------------------------------------------------
 % EDUCATION
@@ -140,23 +129,22 @@ Giga Tech Ltd \hfill Dhaka, Bangladesh
 
 \section*{Education}
 \textbf{Bachelor of Science in Computer Science} \hfill 2020 -- 2024\\
-BRAC University, CGPA: 3.45\\
-Thesis: \textit{Knowledge Distillation and Weight Pruning for Two-step Compression of ConvNets in Rice Leaf Disease Classification}. Published in NSysS Conference, November 2024. \href{https://dl.acm.org/doi/10.1145/3704522.3704525}{DOI Link}\\
+\href{https://www.bracu.ac.bd/}{BRAC University}, CGPA: 3.45\\
+Thesis: \textit{Knowledge Distillation and Weight Pruning for Two-step Compression of ConvNets in Rice Leaf Disease Classification}. Published in NSysS Conference, December 2024. \href{https://dl.acm.org/doi/10.1145/3704522.3704525}{DOI Link}\\
 \textbf{Relevant Coursework:} Pattern Recognition, Neural Networks, Machine Learning, Image Processing, Data Science
 % ---------------------------------------------------------------
 % CERTIFICATIONS
 % ---------------------------------------------------------------
 \section*{Certifications}
-\textbf{Python (Basic)} -- HackerRank, Dec 2024 \hfill \href{https://www.hackerrank.com/certificates/iframe/24b1f60bb693}{Certificate}\\
-\textbf{Java (Basic)} -- HackerRank, Dec 2024 \hfill \href{https://www.hackerrank.com/certificates/iframe/a0d20cadec4f}{Certificate}\\
-\textbf{SQL (Basic)} -- HackerRank, Dec 2024 \hfill \href{https://www.hackerrank.com/certificates/iframe/4728ab6b6d96}{Certificate}
+\textbf{SAP Certified - Joule Studio Developer} -- SAP, Nov 2026 \hfill \href{https://www.credly.com/badges/9bd2bc94-1751-4a61-94cc-0dc341cd4c01/public_url}{Certificate}\\
+\textbf{SAP Certified - Integration Developer} -- SAP, Dec 2026 \hfill \href{https://www.credly.com/badges/57f4539b-da70-4bf0-ab30-dde91aa76579/public_url}{Certificate}\\
 
 % ---------------------------------------------------------------
 % ACTIVITIES
 % ---------------------------------------------------------------
 \section*{Extra-Curricular Activities}
 \begin{itemize}
-    \item Achieved recognition in the National Math Olympiad, National Science Olympiad, and other competitive events. \href{https://drive.google.com/file/d/16LspK1plSKVER3VEShbUcWfIE3-jeLkt/view?usp=sharing}{Certificate}
+    \item Achieved recognition in the National Math Olympiad, National Science Olympiad, and other competitive events. 
     \item Ranked in the BUCC Intra Department Coding Contest.
     \item Served as an Executive Member of the BRAC University Computer Club.
 \end{itemize}

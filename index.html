@@ -2,246 +2,338 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdullah Rahat — Software Engineer</title>
-    <meta name="description" content="Software Engineer specializing in agentic AI systems, backend development, and cross-platform applications.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Abdullah Rahat | Software engineer, SAP and AI agents</title>
+    <meta name="description" content="Abdullah Rahat is a software engineer in Dhaka, Bangladesh. He builds SAP applications, integrations and AI agents for ERP systems.">
+    <link rel="canonical" href="https://amhrahat.github.io/portfolio/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fbfcfa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://amhrahat.github.io/portfolio/">
+    <meta property="og:title" content="Abdullah Rahat, software engineer">
+    <meta property="og:description" content="SAP applications, integrations and AI agents for ERP systems. Based in Dhaka.">
+    <meta property="og:image" content="https://amhrahat.github.io/portfolio/assets/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Abdullah Rahat, software engineer in Dhaka">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="preload" href="assets/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Apply a saved theme before first paint, so the page does not flash -->
+    <script>
+        try {
+            const saved = localStorage.getItem('color-scheme');
+            if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+        } catch {}
+    </script>
     <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abdullah Rahat",
+        "url": "https://amhrahat.github.io/portfolio/",
+        "jobTitle": "SAP Developer",
+        "worksFor": { "@type": "Organization", "name": "Eitekh", "url": "https://www.eitekh.com/" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "BRAC University" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+        "sameAs": ["https://github.com/amhrahat", "https://www.linkedin.com/in/abdullah-rahat-bracu/"]
+    }
+    </script>
 </head>
 <body>
-    <nav class="nav" id="nav">
-        <div class="nav-container">
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#about">About</a></li>
-                <li><a href="#stack">Stack</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-            </ul>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-                <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-            </button>
-        </div>
-    </nav>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <header class="hero" id="hero">
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <p class="hero-kicker">Software Engineer, Dhaka</p>
-                <h1 class="hero-name">Abdullah Rahat</h1>
-                <p class="hero-subtitle">AI-driven backend product builder with app development.</p>
-                <div class="hero-actions">
-                    <a href="Abdullah_Rahat_Rsume_SWE.pdf" download class="btn btn-primary">Download CV</a>
-                </div>
-                <div class="hero-links">
-                    <a href="https://github.com/amhrahat" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/abdullah-rahat-bracu/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                    </a>
-                    <a href="mailto:rahatabdullah879@gmail.com" class="social-link" aria-label="Email">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                    </a>
-                    <a href="tel:+8801312583936" class="social-link" aria-label="Phone">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                    </a>
-                </div>
-            </div>
-            <div class="hero-right">
-                <div class="hero-photo">
-                    <img src="portfolio.jpg" alt="Abdullah Rahat" width="680" height="800">
-                </div>
-            </div>
+    <!-- Arrowhead shared by the project diagrams -->
+    <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+            <marker id="arrow" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+                <path d="M1.5 1 6.5 4l-5 3" />
+            </marker>
+        </defs>
+    </svg>
+
+    <header class="bar">
+        <div class="wrap bar-row">
+            <nav aria-label="Sections">
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a class="wide-only" href="#certifications">Certifications</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+            </nav>
+            <button class="theme" id="theme" type="button" hidden><span id="theme-label">Dark</span><span class="vh-small"> mode</span></button>
         </div>
     </header>
 
-    <section class="section" id="about">
-        <div class="container about-grid">
-            <h2 class="section-heading">About</h2>
-            <div class="about-body">
-                <p>I like figuring out how to make things work better. Most of my work right now is building AI-powered backend systems — the kind that take a messy problem, break it into steps, and get an LLM to actually do something useful with it. I use FastAPI, LangChain, LangGraph, and a lot of PostgreSQL.</p>
-                <p>Before AI, I spent time building and maintaining ERP backend services and Flutter apps that needed to work across platforms. I also did a thesis on compressing deep learning models for rice leaf disease classification — published at NSysS 2024 — which is probably where I got interested in making things efficient and observable.</p>
+    <main id="main">
+        <section class="wrap intro" aria-labelledby="name">
+            <img class="photo" src="assets/photo.webp" width="640" height="800" alt="Portrait of Abdullah Rahat in a yellow kurta" fetchpriority="high">
+            <div class="intro-text">
+                <h1 id="name" translate="no">Abdullah Rahat</h1>
+                <p class="lead">Software engineer in Dhaka. I build SAP applications, integrations and AI agents for ERP systems.</p>
+                <p class="story">I’ve worked on ERP from two sides. At Giga Tech I maintained ABAP applications for a food distribution system with over a million users. At Wyze Tech I built agents for ERPNext that call tools, keep memory and trace each step. I’m now an SAP Developer at Eitekh, working with ABAP, SAP BTP and Cloud Integration.</p>
+                <ul class="line">
+                    <li><a class="button" href="Abdullah_Rahat_Resume.pdf">Resume (PDF)</a></li>
+                    <li><a href="https://www.linkedin.com/in/abdullah-rahat-bracu/">LinkedIn</a></li>
+                    <li><a href="https://github.com/amhrahat">GitHub</a></li>
+                </ul>
+                <ul class="line">
+                    <li><a href="mailto:rahatabdullah879@gmail.com">rahatabdullah879@gmail.com</a> <button class="copy" id="copy" type="button" data-copy="rahatabdullah879@gmail.com" hidden><span aria-live="polite" id="copy-label">Copy</span><span class="vh"> email address</span></button></li>
+                    <li><a href="tel:+8801312583936">+880&nbsp;1312&nbsp;583936</a></li>
+                </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section" id="stack">
-        <div class="container">
-            <h2 class="section-heading">Stack</h2>
-            <div class="stack-grid">
-                <div class="stack-row">
-                    <span class="stack-row-label">Languages</span>
-                    <div class="stack-tags">
-                        <span>Python</span><span>SQL</span><span>Java</span><span>Dart</span>
-                    </div>
-                </div>
-                <div class="stack-row">
-                    <span class="stack-row-label">Frameworks</span>
-                    <div class="stack-tags">
-                        <span>FastAPI</span><span>Spring Boot</span><span>Flutter</span><span>Riverpod</span><span>GoRouter</span><span>Hive</span><span>Dio</span>
-                    </div>
-                </div>
-                <div class="stack-row">
-                    <span class="stack-row-label">Data</span>
-                    <div class="stack-tags">
-                        <span>PostgreSQL</span><span>Pgvector</span><span>Redis</span>
-                    </div>
-                </div>
-                <div class="stack-row">
-                    <span class="stack-row-label">AI / ML</span>
-                    <div class="stack-tags">
-                        <span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Langfuse</span><span>OCR</span><span>XGBoost</span>
-                    </div>
-                </div>
-                <div class="stack-row">
-                    <span class="stack-row-label">Infra</span>
-                    <div class="stack-tags">
-                        <span>Docker</span><span>Celery</span><span>Prometheus</span><span>Loki</span><span>Grafana</span><span>Linux</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="section" id="experience">
-        <div class="container">
-            <h2 class="section-heading">Experience</h2>
-            <div class="experience-list">
-                <div class="experience-card">
-                    <div class="experience-meta">
-                        <span class="experience-date">Oct 2025 — Present</span>
-                    </div>
-                    <div class="experience-body">
-                        <h3>Software Engineer I</h3>
-                        <p class="experience-company">Wyze Tech Ltd</p>
-                        <ul class="experience-details">
-                            <li>Built a Flutter application consuming FastAPI backend services, following clean architecture with Riverpod, GoRouter, Hive, and Dio.</li>
-                            <li>Developed agentic AI systems using FastAPI, LangChain, and LangGraph with multi-step tool execution and Langfuse observability.</li>
-                            <li>Implemented asynchronous workflows with Redis and Celery; configured Prometheus, Loki, and Grafana for logging and tracing.</li>
-                            <li>Built RAG pipelines using Pgvector and external knowledge sources for contextual responses.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="experience-card">
-                    <div class="experience-meta">
-                        <span class="experience-date">Feb 2025 — Sep 2025</span>
-                    </div>
-                    <div class="experience-body">
-                        <h3>Software Engineer</h3>
-                        <p class="experience-company">Giga Tech Ltd</p>
-                        <ul class="experience-details">
-                            <li>Developed and maintained backend services for ERP systems using FastAPI and PostgreSQL.</li>
-                            <li>Designed REST APIs for inventory, order, and user workflows with optimized data handling.</li>
-                            <li>Built and deployed a containerized OCR service for ERP document processing.</li>
-                            <li>Delivered report enhancements, production bug fixes, and transaction code maintenance for an ERP system supporting one million users.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="section" id="projects">
-        <div class="container">
-            <h2 class="section-heading">Projects</h2>
-            <div class="projects-grid">
-                <article class="project-card">
-                    <div class="project-top">
-                        <h3>Blog Platform API</h3>
-                        <span class="project-tech">Spring Boot</span>
-                    </div>
-                    <p class="project-desc">Production-ready blog API with JWT auth, role-based authorization, and OTP email verification. Gemini API integration for AI-powered content generation.</p>
-                    <a href="https://github.com/amhrahat/springboot_blog_app" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
-                </article>
-                <article class="project-card">
-                    <div class="project-top">
-                        <h3>Email Generation Assistant</h3>
-                        <span class="project-tech">FastAPI · LangGraph</span>
-                    </div>
-                    <p class="project-desc">Dual-LLM email generation via OpenRouter with response comparison. Includes an evaluation pipeline scoring fact coverage, tone alignment, and structure quality.</p>
-                    <a href="https://github.com/amhrahat/evaluatio-ai-email-generation" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
-                </article>
-                <article class="project-card">
-                    <div class="project-top">
-                        <h3>MediAI</h3>
-                        <span class="project-tech">FastAPI · LangGraph</span>
-                    </div>
-                    <p class="project-desc">Healthcare assistant with clinical risk prediction, patient triage, and structured medical note generation via XGBoost-based risk stratification.</p>
-                    <a href="https://github.com/amhrahat/shukhee_demo" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
-                </article>
-                <article class="project-card">
-                    <div class="project-top">
-                        <h3>ERPNext Agentic AI System</h3>
-                        <span class="project-tech">LangChain · Frappe</span>
-                    </div>
-                    <p class="project-desc">LLM agent integrating ERPNext via Frappe APIs for natural-language operations. Hybrid LLM support (Ollama, Gemini) with Langfuse observability.</p>
-                    <a href="https://github.com/amhrahat/erp_agent" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
-                </article>
-                <article class="project-card">
-                    <div class="project-top">
-                        <h3>ReAct Graph AI Agent</h3>
-                        <span class="project-tech">LangGraph · FastAPI</span>
-                    </div>
-                    <p class="project-desc">Graph-based LLM agent with conditional routing and stateful execution. ReAct reasoning with dynamic tool invocation across search, ArXiv, and Wikipedia.</p>
-                    <a href="https://github.com/amhrahat/ReAct-Graph-AI-Agent" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
-                </article>
-                <article class="project-card">
-                    <div class="project-top">
-                        <h3>Emergency Connect</h3>
-                        <span class="project-tech">Flutter</span>
-                    </div>
-                    <p class="project-desc">Cross-platform emergency assistance app with local JSON-based data management. Android, iOS, Linux, macOS, and Windows support.</p>
-                    <a href="https://github.com/amhrahat/emergency-connect" target="_blank" rel="noopener" class="project-link">View on GitHub</a>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="section" id="education">
-        <div class="container">
-            <h2 class="section-heading">Education</h2>
-            <div class="education-card">
-                <div class="education-top">
+        <section class="wrap section" id="experience" aria-labelledby="h-experience">
+            <h2 id="h-experience">Experience</h2>
+            <div class="rows">
+                <article class="row">
+                    <p class="when">Nov 2026 – Present</p>
                     <div>
-                        <h3>Bachelor of Science in Computer Science</h3>
-                        <p class="education-school">BRAC University</p>
+                        <h3>SAP Developer</h3>
+                        <p class="where"><a href="https://www.eitekh.com/">Eitekh</a>, Dhaka</p>
+                        <ul class="points">
+                            <li>SAP development in modern ABAP and on SAP BTP, using Cloud Integration (CPI) and OData services to connect SAP with other systems.</li>
+                            <li>Exploring how AI agents can work with SAP to automate workflows and connect services.</li>
+                        </ul>
                     </div>
-                    <div class="education-meta">
-                        <span>2020 — 2024</span>
-                        <span>CGPA 3.45</span>
+                </article>
+                <article class="row">
+                    <p class="when">Oct 2025 – Oct 2026</p>
+                    <div>
+                        <h3>Software Engineer I</h3>
+                        <p class="where"><a href="https://wyzetechltd.com/">Wyze Tech Ltd</a>, Dhaka</p>
+                        <ul class="points">
+                            <li>Developed the Flutter app for the company’s core product with Riverpod, GoRouter, Hive and Dio. Worked with product and design on financial workflows, testing and documentation.</li>
+                            <li>Built agents for ERPNext with LangChain and LangGraph, including tool calling, persistent memory and tracing in Langfuse.</li>
+                            <li>Set up background processing with Redis and Celery, and RAG pipelines on PostgreSQL and pgvector for searching company knowledge.</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="row">
+                    <p class="when">Feb 2025 – Sep 2025</p>
+                    <div>
+                        <h3>Software Engineer</h3>
+                        <p class="where">Giga Tech Ltd, Dhaka</p>
+                        <ul class="points">
+                            <li>Developed and maintained SAP ABAP applications for a food distribution system with over one million users.</li>
+                            <li>Designed custom tables and Data Dictionary objects, and built Module Pool applications, ALV reports and Smart Forms.</li>
+                            <li>Traced production issues to their root cause and managed transport requests across development and production.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="wrap section" id="projects" aria-labelledby="h-projects">
+            <h2 id="h-projects">Projects</h2>
+            <div class="projects">
+                <article class="project">
+                    <div>
+                        <h3>ERPNext agent</h3>
+                        <p>Type a request in plain language and the agent carries it out in ERPNext. It can create customers and look up attendance by employee, status or date.</p>
+                        <p>Arguments are checked against a schema before anything reaches the ERP, and a failed call goes back to the model as an error. Recent messages and a running summary carry over between sessions, and Langfuse traces every model call.</p>
+                        <p class="stack">LangChain, Frappe API, Pydantic, Ollama, Gemini, Langfuse</p>
+                        <p class="links"><a href="https://github.com/amhrahat/erp_agent">Code on GitHub<span class="vh">: ERPNext agent</span></a></p>
+                    </div>
+                    <figure class="plate">
+                        <svg viewBox="0 0 340 250" role="img" aria-labelledby="fig-erp">
+                            <title id="fig-erp">A request goes to the agent. The agent makes a tool call, a schema check validates it, and ERPNext runs it. The result or error returns to the agent, which writes the reply.</title>
+                            <text x="0" y="34.5">Request</text>
+                            <path class="wire" d="M58 30h58" />
+                            <rect class="node node-on" x="120" y="10" width="100" height="40" rx="5" />
+                            <text class="mid text-on" x="170" y="34.5">Agent</text>
+                            <path class="wire" d="M220 30h62" />
+                            <text x="290" y="34.5">Reply</text>
+                            <path class="wire" d="M150 50v50" />
+                            <text class="note end" x="140" y="80">tool call</text>
+                            <rect class="node" x="112" y="104" width="116" height="40" rx="5" />
+                            <text class="mid" x="170" y="128.5">Schema check</text>
+                            <path class="wire" d="M150 144v52" />
+                            <rect class="node" x="120" y="200" width="100" height="40" rx="5" />
+                            <text class="mid" x="170" y="224.5">ERPNext</text>
+                            <path class="wire" d="M220 220h30a8 8 0 0 0 8-8V84a8 8 0 0 0-8-8h-44a8 8 0 0 1-8-8V54" />
+                            <text class="note" x="268" y="146">result</text>
+                            <text class="note" x="268" y="162">or error</text>
+                            <text class="note end" x="140" y="168">add customer or</text>
+                            <text class="note end" x="140" y="184">get attendance</text>
+                        </svg>
+                    </figure>
+                </article>
+
+                <article class="project">
+                    <div>
+                        <h3>MediAI</h3>
+                        <p>Three tools for a telehealth service behind one FastAPI app: a risk score from a patient’s vitals, a triage step that sets urgency and picks one of nine specialties, and a formatter that turns a visit note into JSON.</p>
+                        <p>The risk model is trained on 4,000 synthetic records, so this is a demo and not a clinical tool.</p>
+                        <p class="stack">FastAPI, XGBoost, LangGraph, OpenRouter</p>
+                        <p class="links"><a href="https://github.com/amhrahat/mediai">Code on GitHub<span class="vh">: MediAI</span></a></p>
+                    </div>
+                    <figure class="plate">
+                        <svg viewBox="0 0 340 208" role="img" aria-labelledby="fig-med">
+                            <title id="fig-med">Vitals go through an XGBoost model and come out as low, moderate or high risk. A complaint goes through a LangGraph flow that sets urgency, then specialty. A visit note goes through a language model and comes out as structured JSON.</title>
+                            <text x="0" y="34.5">Vitals</text>
+                            <path class="wire" d="M44 30h52" />
+                            <rect class="node" x="100" y="10" width="92" height="40" rx="5" />
+                            <text class="mid" x="146" y="34.5">XGBoost</text>
+                            <path class="wire" d="M192 30h30" />
+                            <text x="232" y="26.5">Low, moderate</text>
+                            <text x="232" y="43.5">or high risk</text>
+
+                            <text x="0" y="108.5">Complaint</text>
+                            <path class="wire" d="M70 104h26" />
+                            <rect class="node node-on" x="100" y="84" width="92" height="40" rx="5" />
+                            <text class="mid text-on" x="146" y="108.5">LangGraph</text>
+                            <path class="wire" d="M192 104h30" />
+                            <text x="232" y="100.5">Urgency, then</text>
+                            <text x="232" y="117.5">specialty</text>
+
+                            <text x="0" y="182.5">Visit note</text>
+                            <path class="wire" d="M70 178h26" />
+                            <rect class="node" x="100" y="158" width="92" height="40" rx="5" />
+                            <text class="mid" x="146" y="182.5">LLM</text>
+                            <path class="wire" d="M192 178h30" />
+                            <text x="232" y="182.5">Fields as JSON</text>
+                        </svg>
+                    </figure>
+                </article>
+
+                <article class="project">
+                    <div>
+                        <h3>Email generation assistant</h3>
+                        <p>Takes an intent, a list of facts and a tone, and returns a subject and body.</p>
+                        <p>I ran two setups through the same ten test cases and scored every email on whether it kept the facts, matched the tone and had the right parts. An LLM judge scores tone. The other two are plain code.</p>
+                        <p class="stack">FastAPI, LangChain, OpenRouter, Pydantic, SQLAlchemy</p>
+                        <p class="links"><a href="https://github.com/amhrahat/evaluatio-ai-email-generation">Code on GitHub<span class="vh">: email generation assistant</span></a> <a href="https://github.com/amhrahat/evaluatio-ai-email-generation/tree/main/evaluation">Full results</a></p>
+                    </div>
+                    <figure class="plate">
+                        <table class="scores">
+                            <caption>Mean of 10 test cases, 1 is best</caption>
+                            <thead>
+                                <tr>
+                                    <td></td>
+                                    <th scope="col">GPT-4o mini <span>detailed prompt</span></th>
+                                    <th scope="col">Llama 3.2 1B <span>short prompt</span></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><th scope="row">Facts</th><td>0.847</td><td>0.785</td></tr>
+                                <tr><th scope="row">Tone</th><td>0.995</td><td>0.875</td></tr>
+                                <tr><th scope="row">Structure</th><td>1.000</td><td>0.950</td></tr>
+                            </tbody>
+                            <tfoot>
+                                <tr><th scope="row">Overall</th><td>0.947</td><td>0.870</td></tr>
+                            </tfoot>
+                        </table>
+                    </figure>
+                </article>
+
+                <article class="project">
+                    <div>
+                        <h3>ReAct graph agent</h3>
+                        <p>A small LangGraph agent that decides at each step whether to answer or call a tool. It can search the web, arXiv and Wikipedia, and check the time.</p>
+                        <p>Tool results go back to the model until it has enough to answer. It works with Gemini or a local model through Ollama.</p>
+                        <p class="stack">LangGraph, LangChain, FastAPI, Gemini, Ollama</p>
+                        <p class="links"><a href="https://github.com/amhrahat/ReAct-Graph-AI-Agent">Code on GitHub<span class="vh">: ReAct graph agent</span></a></p>
+                    </div>
+                    <figure class="plate">
+                        <svg viewBox="0 0 340 176" role="img" aria-labelledby="fig-react">
+                            <title id="fig-react">A question goes to the model. The model can call one of four tools, web search, arXiv, Wikipedia or a clock, and gets the result back. When it has enough, it gives the answer.</title>
+                            <text x="0" y="34.5">Question</text>
+                            <path class="wire" d="M62 30h54" />
+                            <rect class="node node-on" x="120" y="10" width="100" height="40" rx="5" />
+                            <text class="mid text-on" x="170" y="34.5">Model</text>
+                            <path class="wire" d="M220 30h58" />
+                            <text x="286" y="34.5">Answer</text>
+                            <path class="wire" d="M150 50v72" />
+                            <path class="wire" d="M190 126V54" />
+                            <text class="note end" x="140" y="92">tool call</text>
+                            <text class="note" x="200" y="92">result</text>
+                            <rect class="node" x="1" y="126" width="338" height="40" rx="5" />
+                            <path class="split" d="M84 126v40M168 126v40M264 126v40" />
+                            <text class="mid" x="42.5" y="150.5">Web</text>
+                            <text class="mid" x="126" y="150.5">arXiv</text>
+                            <text class="mid" x="216" y="150.5">Wikipedia</text>
+                            <text class="mid" x="301.5" y="150.5">Clock</text>
+                        </svg>
+                    </figure>
+                </article>
+            </div>
+        </section>
+
+        <section class="wrap section" id="certifications" aria-labelledby="h-certs">
+            <h2 id="h-certs">Certifications</h2>
+            <div class="rows rows-tight">
+                <div class="row">
+                    <p class="when">Dec 2026</p>
+                    <div>
+                        <h3>SAP Certified – Integration Developer</h3>
+                        <p class="where"><a href="https://www.credly.com/badges/57f4539b-da70-4bf0-ab30-dde91aa76579/public_url">Verify on Credly<span class="vh">: Integration Developer</span></a></p>
                     </div>
                 </div>
-                <p class="education-thesis"><strong>Thesis —</strong> Knowledge Distillation and Weight Pruning for Two-step Compression of ConvNets in Rice Leaf Disease Classification. Published in NSysS Conference, November 2024. <a href="https://dl.acm.org/doi/10.1145/3704522.3704525" target="_blank" rel="noopener">DOI Link</a></p>
-                <p class="education-coursework"><strong>Coursework —</strong> Pattern Recognition, Neural Networks, Machine Learning, Image Processing, Data Science</p>
+                <div class="row">
+                    <p class="when">Nov 2026</p>
+                    <div>
+                        <h3>SAP Certified – Joule Studio Developer</h3>
+                        <p class="where"><a href="https://www.credly.com/badges/9bd2bc94-1751-4a61-94cc-0dc341cd4c01/public_url">Verify on Credly<span class="vh">: Joule Studio Developer</span></a></p>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <h3 class="subsection-heading">Certifications</h3>
-            <div class="cert-list">
-                <a href="https://www.hackerrank.com/certificates/iframe/24b1f60bb693" target="_blank" rel="noopener" class="cert-row">
-                    <span>Python (Basic)</span><span class="cert-issuer">HackerRank, Dec 2024</span>
-                </a>
-                <a href="https://www.hackerrank.com/certificates/iframe/a0d20cadec4f" target="_blank" rel="noopener" class="cert-row">
-                    <span>Java (Basic)</span><span class="cert-issuer">HackerRank, Dec 2024</span>
-                </a>
-                <a href="https://www.hackerrank.com/certificates/iframe/4728ab6b6d96" target="_blank" rel="noopener" class="cert-row">
-                    <span>SQL (Basic)</span><span class="cert-issuer">HackerRank, Dec 2024</span>
-                </a>
+        <section class="wrap section" id="education" aria-labelledby="h-education">
+            <h2 id="h-education">Education</h2>
+            <div class="rows">
+                <div class="row">
+                    <p class="when">2020 – 2024</p>
+                    <div>
+                        <h3>BSc in Computer Science</h3>
+                        <p class="where"><a href="https://www.bracu.ac.bd/">BRAC University</a>, CGPA 3.45</p>
+                        <p class="body">Coursework in pattern recognition, neural networks, machine learning, image processing and data science.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <p class="when">Thesis, 2024</p>
+                    <div>
+                        <h3 class="paper"><a href="https://dl.acm.org/doi/10.1145/3704522.3704525">Knowledge Distillation and Weight Pruning for Two-step Compression of ConvNets in Rice Leaf Disease Classification</a></h3>
+                        <p class="body">Large image classifiers are too heavy for small devices. We compressed them with distillation and pruning, and ResNet50 still reached 99.5% accuracy on rice leaf images, both as the distilled student and after pruning.</p>
+                        <p class="cite">Tashik Ahmed, Sumaitha Jannat, <strong>Abdullah Rahat</strong>, Jarin Akter Mou, Md. Farhadul Islam, Jannatun Noor. 11th International Conference on Networking, Systems, and Security (NSysS 2024), pp.&nbsp;72–78.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <p class="when">Activities</p>
+                    <ul class="points">
+                        <li>Recognized in the National Math Olympiad and National Science Olympiad.</li>
+                        <li>Ranked in the BRAC University Computer Club’s intra-department coding contest.</li>
+                        <li>Executive member of the BRAC University Computer Club.</li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer class="footer">
-        <div class="container footer-row">
-            <span>&copy; 2026 Abdullah Rahat</span>
-            <a href="#hero">Back to top</a>
-        </div>
+        <section class="wrap section" id="skills" aria-labelledby="h-skills">
+            <h2 id="h-skills">Skills</h2>
+            <dl class="skills">
+                <div><dt>SAP</dt><dd>ABAP, ALV reports, Smart Forms, Module Pool, SAP BTP, OData, Cloud Integration, Joule Studio</dd></div>
+                <div><dt>AI engineering</dt><dd>Agents, RAG, tool calling, LLM integration</dd></div>
+                <div><dt>Languages</dt><dd>Python, SQL, Java, ABAP</dd></div>
+                <div><dt>Frameworks</dt><dd>FastAPI, LangChain, LangGraph</dd></div>
+                <div><dt>Databases</dt><dd>PostgreSQL, pgvector, Redis</dd></div>
+                <div><dt>Tools</dt><dd>Docker, Git, Celery, Postman, Prometheus, Loki, Grafana, Linux</dd></div>
+            </dl>
+        </section>
+    </main>
+
+    <footer class="wrap foot">
+        <p>Abdullah Rahat, Dhaka, Bangladesh. Updated December 2026.</p>
+        <p class="foot-links"><a href="mailto:rahatabdullah879@gmail.com">Email</a> <a href="https://www.linkedin.com/in/abdullah-rahat-bracu/">LinkedIn</a> <a href="https://github.com/amhrahat">GitHub</a></p>
     </footer>
 
     <script src="script.js"></script>

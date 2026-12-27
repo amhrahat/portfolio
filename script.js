@@ -1,59 +1,43 @@
-// Theme toggle
-const themeToggle = document.getElementById('themeToggle');
-const html = document.documentElement;
+// The page works without this file. It only adds the theme switch and the copy button.
 
-function setTheme(theme) {
-    html.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
+const root = document.documentElement;
+const systemDark = matchMedia('(prefers-color-scheme: dark)');
+const themeButton = document.getElementById('theme');
+const themeLabel = document.getElementById('theme-label');
+
+const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : systemDark.matches);
+
+// The button names the theme you would switch to
+function updateThemeLabel() {
+    themeLabel.textContent = isDark() ? 'Light' : 'Dark';
 }
 
-// Load saved theme or default to dark
-const savedTheme = localStorage.getItem('theme') || 'dark';
-setTheme(savedTheme);
-
-themeToggle.addEventListener('click', () => {
-    const current = html.getAttribute('data-theme');
-    setTheme(current === 'dark' ? 'light' : 'dark');
+themeButton.addEventListener('click', () => {
+    const next = isDark() ? 'light' : 'dark';
+    root.dataset.theme = next;
+    updateThemeLabel();
+    // Private windows can refuse storage. The switch still works for this visit.
+    try { localStorage.setItem('color-scheme', next); } catch {}
 });
 
-// Mobile menu toggle
-const navToggle = document.getElementById('navToggle');
-const navLinks = document.getElementById('navLinks');
+systemDark.addEventListener('change', updateThemeLabel);
+updateThemeLabel();
+themeButton.hidden = false;
 
-navToggle.addEventListener('click', () => {
-    navToggle.classList.toggle('active');
-    navLinks.classList.toggle('open');
-});
+const copyButton = document.getElementById('copy');
+const copyLabel = document.getElementById('copy-label');
 
-navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-        navToggle.classList.remove('active');
-        navLinks.classList.remove('open');
-    });
-});
-
-// Nav scroll border
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 10);
-});
-
-// Active nav link highlighting
-const sections = document.querySelectorAll('section[id]');
-const navItems = navLinks.querySelectorAll('a');
-
-function updateActiveNav() {
-    const scrollPos = window.scrollY + 120;
-    sections.forEach(section => {
-        const top = section.offsetTop;
-        const height = section.offsetHeight;
-        const id = section.getAttribute('id');
-        if (scrollPos >= top && scrollPos < top + height) {
-            navItems.forEach(item => {
-                item.classList.toggle('active', item.getAttribute('href') === `#${id}`);
-            });
+if (navigator.clipboard) {
+    let reset;
+    copyButton.hidden = false;
+    copyButton.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(copyButton.dataset.copy);
+            copyLabel.textContent = 'Copied';
+        } catch {
+            copyLabel.textContent = 'Copy failed';
         }
+        clearTimeout(reset);
+        reset = setTimeout(() => { copyLabel.textContent = 'Copy'; }, 2000);
     });
 }
-
-window.addEventListener('scroll', updateActiveNav);
